@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Casty Kinyua — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">CK<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">👋 Hello, I'm</p>
+      <h1 class="hero-name reveal">Casty<br><span>Kinyua</span></h1>
+      <p class="hero-title reveal">Frontend Developer &amp; WordPress Specialist</p>
+      <p class="hero-desc reveal">A creative web developer studying at <strong>Learning Lions Bootcamp</strong>, building beautiful, functional websites and learning every day.</p>
+      <div class="hero-ctas reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-card">
+        <div class="hero-avatar">CK</div>
+        <div class="hero-card-info">
+          <span class="hero-badge">🟢 Available for work</span>
+          <p>Learning Lions Bootcamp</p>
+          <p>Turkana, Kenya 🇰🇪</p>
+        </div>
+        <div class="hero-card-stats">
+          <div><strong>3+</strong><span>Projects</span></div>
+          <div><strong>5+</strong><span>Skills</span></div>
+          <div><strong>1yr</strong><span>Learning</span></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who I Am</span>
+        <h2>About <em>Me</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Casty Kinyua</strong>, a passionate frontend developer currently sharpening my skills at <strong>Bootcamp at Learning Lions</strong> in Nairobi. I love turning ideas into clean, interactive web experiences.</p>
+          <p>My journey started with curiosity — I wanted to understand how websites work. Now I build them. From crafting pixel-perfect layouts in HTML &amp; CSS to spinning up WordPress sites for real clients, I'm always growing.</p>
+          <p>I believe great design and clean code go hand-in-hand. I'm looking for opportunities to contribute, collaborate, and keep levelling up.</p>
+          <div class="about-chips">
+            <span>🎓 Learning Lions </span>
+            <span>📍 Turkana, Kenya</span>
+            <span>💡 Open to opportunities</span>
+            <span>🚀 Always learning</span>
+          </div>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-card">
+            <i class="fas fa-code"></i>
+            <h4>Clean Code</h4>
+            <p>I write readable, maintainable code with attention to structure and best practices.</p>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-paint-brush"></i>
+            <h4>Creative Design</h4>
+            <p>I combine design sense with technical skills to craft engaging user experiences.</p>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h4>Responsive First</h4>
+            <p>Every site I build works beautifully on all screen sizes, from phone to desktop.</p>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-bolt"></i>
+            <h4>Fast Learner</h4>
+            <p>I pick up new tools and technologies quickly and love staying on the cutting edge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2>My <em>Skills</em></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-card">
+          <div class="skill-icon html-icon"><i class="fab fa-html5"></i></div>
+          <h4>HTML5</h4>
+          <p>Semantic, accessible markup</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon css-icon"><i class="fab fa-css3-alt"></i></div>
+          <h4>CSS3</h4>
+          <p>Layouts, animations, responsive</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon js-icon"><i class="fab fa-js-square"></i></div>
+          <h4>JavaScript</h4>
+          <p>Interactivity & DOM manipulation</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
+          <span class="skill-pct">65%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon php-icon"><i class="fab fa-php"></i></div>
+          <h4>PHP</h4>
+          <p>Server-side scripting basics</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="40"></div></div>
+          <span class="skill-pct">40%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon wp-icon"><i class="fab fa-wordpress"></i></div>
+          <h4>WordPress</h4>
+          <p>Themes, plugins, customisation</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon db-icon"><i class="fas fa-database"></i></div>
+          <h4>Databases</h4>
+          <p>MySQL, basic queries & CRUD</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="35"></div></div>
+          <span class="skill-pct">35%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've Built</span>
+        <h2>My <em>Projects</em></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-img project-img-1">
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>WordPress</span><span>CSS</span></div>
+            <h3>Business Website</h3>
+            <p>A fully responsive WordPress site for a local business with custom theme, contact form, and gallery.</p>
+          </div>
+        </div>
+        <div class="project-card reveal" style="--delay:0.1s">
+          <div class="project-img project-img-2">
+            <div class="project-overlay">
+              <a href="https://casty.lionlink.org/" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Quiz App</h3>
+            <p>Interactive quiz with countdown timer, score tracking and smooth animated transitions. Pure vanilla JS.</p>
+          </div>
+        </div>
+        <div class="project-card reveal" style="--delay:0.2s">
+          <div class="project-img project-img-3">
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>PHP</span><span>MySQL</span></div>
+            <h3>Student Records</h3>
+            <p>A CRUD application to manage student data — add, view, update and delete records with PHP and MySQL.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Offer</span>
+        <h2>My <em>Services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-number">01</div>
+          <i class="fas fa-laptop-code service-icon"></i>
+          <h3>Web Development</h3>
+          <p>Building clean, fast, and responsive websites from scratch using modern HTML, CSS, and JavaScript. Every site is crafted with care and attention to detail.</p>
+          <ul>
+            <li>Responsive design</li>
+            <li>Cross-browser compatibility</li>
+            <li>Performance optimisation</li>
+          </ul>
+        </div>
+        <div class="service-card reveal" style="--delay:0.1s">
+          <div class="service-number">02</div>
+          <i class="fab fa-wordpress service-icon"></i>
+          <h3>WordPress Websites</h3>
+          <p>Creating professional WordPress sites with custom themes, plugins, and content management systems tailored to your needs.</p>
+          <ul>
+            <li>Custom theme setup</li>
+            <li>Plugin configuration</li>
+            <li>WooCommerce basics</li>
+          </ul>
+        </div>
+        <div class="service-card reveal" style="--delay:0.2s">
+          <div class="service-number">03</div>
+          <i class="fas fa-palette service-icon"></i>
+          <h3>Frontend Design</h3>
+          <p>Designing beautiful, user-friendly interfaces that look great and feel intuitive. From layouts to animations, I focus on the user experience.</p>
+          <ul>
+            <li>UI design & layout</li>
+            <li>CSS animations</li>
+            <li>Mobile-first approach</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's <em>Connect</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>I'm open to freelance projects, internships, and collaborations. Whether you need a website built or just want to say hi — I'd love to hear from you!</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>castykkinyua@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Turkana, Kenya</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Learning Lions</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Enquiry" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">CK<span>.</span></a>
+          <p>Frontend developer & WordPress enthusiast, built at Learning Lions Bootcamp.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Casty Kinyua. Built with ❤️ at Learning Lions Bootcamp.</p>
+        <a href="#hero" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
